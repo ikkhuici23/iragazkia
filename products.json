@@ -1,0 +1,252 @@
+{
+    "products": {
+        "trousers": [
+            {
+                "id": 0,
+                "name": "Classic Chino Pants",
+                "price": 35,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 1,
+                "name": "Slim Fit Jeans",
+                "price": 45,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 2,
+                "name": "Cargo Trousers",
+                "price": 40,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 3,
+                "name": "Linen Summer Pants",
+                "price": 50,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 4,
+                "name": "Athletic Joggers",
+                "price": 30,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 5,
+                "name": "Wide-Leg Trousers",
+                "price": 55,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 6,
+                "name": "Wool Dress Pants",
+                "price": 60,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 7,
+                "name": "Straight Fit Jeans",
+                "price": 42,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 8,
+                "name": "Corduroy Pants",
+                "price": 48,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 9,
+                "name": "Tailored Black Trousers",
+                "price": 65,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            }
+        ],
+        "shirts": [
+            {
+                "id": 0,
+                "name": "Classic White Tee",
+                "price": 15,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 1,
+                "name": "Oxford Button-Down",
+                "price": 28,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 2,
+                "name": "Flannel Plaid Shirt",
+                "price": 32,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 3,
+                "name": "Striped Casual Shirt",
+                "price": 30,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 4,
+                "name": "Denim Shirt",
+                "price": 35,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 5,
+                "name": "Polo Shirt",
+                "price": 22,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 6,
+                "name": "Linen Short-Sleeve Shirt",
+                "price": 33,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 7,
+                "name": "Graphic Tee",
+                "price": 20,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 8,
+                "name": "Black Dress Shirt",
+                "price": 38,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 9,
+                "name": "Oversized Tee",
+                "price": 18,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            }
+        ],
+        "sweats": [
+            {
+                "id": 0,
+                "name": "Basic Hoodie",
+                "price": 40,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 1,
+                "name": "Zip-Up Hoodie",
+                "price": 45,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 2,
+                "name": "Crewneck Sweatshirt",
+                "price": 35,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 3,
+                "name": "Fleece Pullover",
+                "price": 42,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 4,
+                "name": "Athletic Sweatshirt",
+                "price": 38,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 5,
+                "name": "Heavyweight Hoodie",
+                "price": 50,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 6,
+                "name": "Vintage Wash Hoodie",
+                "price": 47,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 7,
+                "name": "Turtleneck Sweat",
+                "price": 44,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 8,
+                "name": "Oversized Sweatshirt",
+                "price": 39,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 9,
+                "name": "Quarter Zip Sweat",
+                "price": 41,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            }
+        ],
+        "shoes": [
+            {
+                "id": 0,
+                "name": "White Sneakers",
+                "price": 55,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 1,
+                "name": "Running Shoes",
+                "price": 70,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 2,
+                "name": "Leather Boots",
+                "price": 95,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 3,
+                "name": "Slip-On Canvas Shoes",
+                "price": 40,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 4,
+                "name": "High-Top Sneakers",
+                "price": 65,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 5,
+                "name": "Loafers",
+                "price": 80,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 6,
+                "name": "Sandals",
+                "price": 25,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 7,
+                "name": "Trail Hiking Shoes",
+                "price": 85,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 8,
+                "name": "Dress Oxfords",
+                "price": 100,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            },
+            {
+                "id": 9,
+                "name": "Skate Shoes",
+                "price": 50,
+                "image": "https://file-examples.com/storage/febe17f9e569286d89a0013/2017/10/file_example_JPG_100kB.jpg"
+            }
+        ]
+    }
+}
